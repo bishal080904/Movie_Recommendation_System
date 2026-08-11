@@ -1,47 +1,21 @@
-# Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
-env/
+.venv/
 venv/
-ENV/
-*.egg-info/
-dist/
-build/
-.eggs/
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+.streamlit/secrets.toml
+data/*.zip
+data/movies_full.csv
 
-# IDE
+# Local development
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
-
-# Environment variables
-.env
-.env.local
-
-# Logs
-logs/
 *.log
-
-# Data
-data/raw/
-data/processed/
-*.pkl
-*.pickle
-
-# Models
-models/trained_model.pkl
-models/*.pkl
-
-# Testing
-.pytest_cache/
-.coverage
-htmlcov/
-
-# OS
 .DS_Store
 Thumbs.db
+
+# Large/generated datasets
+data/movies_full.csv
+data/*.zip
